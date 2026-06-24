@@ -1,0 +1,24 @@
+# Visual Studio temp/build files
+.vs/
+game/Debug/
+game/Release/
+game/x64/
+game/x86/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.obj
+*.pdb
+*.ilk
+*.tlog
+*.lastbuildstate
+*.idb
+*.manifest
+*.res
+*.cache
+*.log
+
+# Ignore compiled executables
+bin/Release/space_shooter.exe
+bin/Debug/space_shooter.exe
